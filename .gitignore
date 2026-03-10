@@ -5,6 +5,7 @@ client/node_modules/
 # Environment
 .env
 .env.local
+server/.env
 
 # Build
 build/
@@ -18,6 +19,9 @@ dist/
 __pycache__/
 *.pyc
 venv/
+server/venv/
+blip_service/venv/
+*.egg-info/
 
 # Logs
 *.log
